@@ -100,9 +100,33 @@ void print(int i, string s){
 
 All three functions are valid functions because they are overloaded- they have the same name but different arguments.
 
-### When to use functions?
+## Comments
+
+Comments are used to cancel code evaluation and be read as a note for a developer. In order to add a comment, use double slash- `//`. For example:
+
+```java
+// This is a comment! a is an integer.
+int a = 1;
+```
+
+Comments can be multiline. Multiline comments start with a slash (`/`) and an asterisk (`*`) and end with an asterisk(`*`) and a slash (`/`). For example:
+
+```java
+/*
+This is a mult
+line
+comment
+Below is a. 
+A is an integer.
+*/
+int a = 1;
+```
+
+## When to use functions?
 
 A function is a great way not only to reduce code duplications (through reusable blocks of code) but also it's invaluable when we want to make code more readable. We can split a big function into smaller steps, reducing the complexity of each individual step. When writing a function try to keep it small and simple and all the parts which might not be related to just what it does- extract it elsewhere and just pass what you need as arguments.
+
+Sometimes, you might be tempted to write a comment instead of splitting code in a function. Short-term- that's great, however as code grows old, comments might become outdated and sometimes even start lying. However, code does not lie. Prefer to write code which speaks for itself (compose big functions from smaller functions) rather than having big functions with explanations for blocks of code.
 
 ## Do you understand the topic?
 
