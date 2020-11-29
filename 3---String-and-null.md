@@ -24,7 +24,7 @@ What if you wanted to store double quotes within a variable? `String text = """"
 Using the escaping character, you can create some other special characters:
 - `\n` - end of line,
 - `\t` - tab,
-- \"- quotation mark.
+- `\"`- quotation mark.
 
 ## String equality
 
@@ -68,6 +68,28 @@ If we have many words, we can glue them together using some (or none) delimiter.
 
 ### Replacing
 
+Sometimes, we might need to swap one character of a string (or a block of text) with another. This is done using the `replace(oldText, newText)` method. A good use case example could be a poor man's translation. Let's say we want to translate a text, converting all `Labas` to `Helo`. For example:
+
+```java
+String greetingsLt = "Labas, Giunter. Labas, Paul.";
+String greetingsEn = greetingsLt.replace("Labas", "Hello");
+``` 
+
+This results in `greetingsEn` to be equal to `Hello, Giunter. Hello, Paul.`.
+
 ### Searching
 
+
+
 ### Remove white spaces
+
+Often, we might want to have a clean string with just the text, without any whitespaces. We can achieve this using `trim()` method. For example:
+```
+String text = "   a ";
+String trimmed = text.trim();
+``` 
+
+This results in `trimmed` to be equal to `a`.
+
+### Is string empty or whitespace
+
