@@ -8,7 +8,14 @@ Why do we need double quotes? Imagine if you have a variable called `Kaisinel`. 
 
 ## Null
 
-We already know that every variable within a class scope has a default value. String is no exception- its default value is null. **Null** means that the **value is unknown**. The problem with null is that we cannot interact with them. For example, checking the length of a Stirng, 
+We already know that every variable within a class scope has a default value. String is no exception- its default value is null. **Null** means that the **value is unknown**. The problem with null is that we cannot interact with them. For example, checking the length of a string is done using `length()` function:
+
+```java
+String text = null;
+text.length();
+```
+
+The code above will throw an error- `NullPointerException`. The compiler cannot see how you will use the value, it cannot expect it to be set to null at some point, therefore it will compile just fine, but running such a code will fail. Avoid leaving null values.
 
 ## Escaping text and special characters
 
