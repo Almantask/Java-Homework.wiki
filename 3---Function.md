@@ -9,9 +9,9 @@ A function is a block of code called under some name.
 Every function must have 3 things: a return type, a name and a body. For example:
 
 ```java
-int get1(){ // body- start
+int get1(){
   return 1;
-} // body- end
+}
 ```
 
 The name of our function is `get1`. It returns `int`. Within the body (`{` and `}`) we return 1. Every function which returns a value must have a return statement within its body.
