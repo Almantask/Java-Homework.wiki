@@ -24,4 +24,4 @@ Primitive types are usually the same across most programming languages.
   - count of people? 
   - weight and height?
   - first letter of your name?
-  - the answer to question: "Did you understand primitive types?"
+  - the answer to the question: "Did you understand primitive types?"
