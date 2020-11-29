@@ -59,3 +59,57 @@ A function without arguments is called a parameterless function and can be calle
 #### With parameters
 
 A function with arguments can be called passing the arguments in brackets- `printAandB(1.0f, 2)`
+
+### Function overloading
+
+It's not possible to create two functions with the same name and arguments. However, if the arguments (either their types or their count) is different we create as many functions as we want. Such functions are called overloaded.
+
+#### Example
+
+We can either print a character:
+
+```java
+void print(char c){
+  System.out.println(c);
+}
+```
+
+or a string:
+
+```java
+void print(string s){
+  System.out.println(s);
+}
+```
+
+or an integer:
+
+```java
+void print(int i){
+  System.out.println(i);
+}
+```
+
+or an integer and a string:
+
+```java
+void print(int i, string s){
+  System.out.println(i + s);
+}
+```
+
+All three functions are valid functions because they are overloaded- they have the same name but different arguments.
+
+### When to use functions?
+
+A function is a great way not only to reduce code duplications (through reusable blocks of code) but also it's invaluable when we want to make code more readable. We can split a big function into smaller steps, reducing the complexity of each individual step. When writing a function try to keep it small and simple and all the parts which might not be related to just what it does- extract it elsewhere and just pass what you need as arguments.
+
+## Do you understand the topic?
+
+- Create a function which 
+  - reads name from console.
+  - reads weight from console.
+  - reads height from console.
+  - calculates body-mass index.
+  - prints name with body-mass index.
+  - combines all together: reads your name, weight and height, then calculates body-mass index and then prints the result (with your name) to the console.
