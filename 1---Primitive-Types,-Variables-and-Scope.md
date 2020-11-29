@@ -68,3 +68,4 @@ A variable within a function scope will have no value (not even a default value)
 - What is a variable?
 - Every variable has what 3 parts?
 - A variable `a` is defined in a class scope and variable `b` is defined in a function scope. Both variables will have no value. Which variable must have a value assigned explicitly before using it?
+- What is a scope?
