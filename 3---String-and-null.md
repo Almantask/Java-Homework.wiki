@@ -4,7 +4,7 @@
 
 String is a type used for storing text. For example `String name = "Kaisinel";`. `name` is a variable which stores a value `Kaisinel`. Always, whatever a string stores must be in double quotes (`""`). 
 
-Why do we need double quotes? Imagine if you have a variable called `Kaisinel`. And now you want to set a name to `Kaisinel`. How would the program know if it's the value Kaisinel or the variable kaisinel that you want? That's why we add double quotes- to indicate that we will use a value instead of a variable or any other piece of code.
+Why do we need double quotes? Imagine if you have a variable called `Kaisinel`. And now you want to set a name to `Kaisinel`. How would the program know if it's the value Kaisinel or the variable kaisinel that you want? That's why we add double quotes- to indicate that we will use a **text value** instead of a variable or any other piece of code.
 
 ## Null
 
@@ -19,15 +19,52 @@ The code above will throw an error- `NullPointerException`. The compiler cannot 
 
 ## Escaping text and special characters
 
+What if you wanted to store double quotes within a variable? `String text = """"` doesn't work, because a string expects only two quotes. What you need to work around this issue is an escaping character- `\`. Writing `String text = "\"\""` works.
+
+Using the escaping character, you can create some other special characters:
+- `\n` - end of line,
+- `\t` - tab,
+- \"- quotation mark.
+
 ## String equality
+
+String is a special type, because it can have an unknown value. In fact, two strings with the same value might not be equal. To avoid that, compare Strings using `oneString.equals(otherString)` method. For example, if user inputs "a" into the console
+
+```java
+Scanner in = new Scanner(System.in); 
+String a1 = in.nextLine(); 
+```
+
+and we declare a variable `string a2 = "a";`. Doing this `a1 == a2` will return `false`, regardless of both values being "a". Where a string comes from (if it was hard coded or read from a console) matters. To ignore this, we should use the equals method- `a1.equals(a2)`. This returns `true`.
 
 ## Useful string methods
 
+A type String is not only useful because it can store text, but it provides a whole bunch of methods to help us work with text.
+
 ### Cutting
+
+Sometimes, we might want to ignore a part of a string and cut it. This is done using a `substring(start, end)` method, which takes two parameters: start index and end index. A good use case for this could be getting initials of a person:
+
+```java
+String name = "Almantas";
+String surname = "Karpavičius";
+String initials = name.substring(0,1) + surname.substring(0,1);
+```
 
 ### Splitting
 
+If a string is separated with some delimiter (any string), then we can split it. It's done using the `split("regex")` function. This is especially convenient for getting comma-separated values. For example:
+
+```
+String text = "kai,ko,ki";
+String[] words = text.split(",");
+```
+
+This results in words: `kai`, `ko` and `ki`.
+
 ### Joining
+
+If we have many words, we can glue them together using some (or none) delimiter. This is done using a `String.join(delimeter, words)` method. For example, if we have words `String[] words = {"a", "ba", "c"};` and we wanted them all to be concatenated in one string, we could do `String.join("", words);`
 
 ### Replacing
 
