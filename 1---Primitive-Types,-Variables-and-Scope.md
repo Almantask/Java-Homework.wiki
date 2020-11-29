@@ -51,7 +51,7 @@ In the example above, we have 3 scopes: `Program` class scope, function `main` s
 
 ### Variables within a class scope
 
-In the example above, int b will have a default value of 0. It will have such a value because variables within a class scope will always have a default value until they get a different value assigned. This is not the case for function variables.
+In the example above, int b will have a default value of 0. It will have such a value because variables within a class scope will always have a default value until they get a different value assigned (default values can be seen in the table above). This is not the case for function variables.
 
 ### Variables within a function scope
 
