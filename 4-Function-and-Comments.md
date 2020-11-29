@@ -58,7 +58,7 @@ A function without arguments is called a parameterless function and can be calle
 
 #### With parameters
 
-A function with arguments can be called passing the arguments in brackets- `printAandB(1.0f, 2)`
+A function with arguments can be called passing the arguments in brackets- `printAandB(1.0f, 2);`
 
 ### Function overloading
 
