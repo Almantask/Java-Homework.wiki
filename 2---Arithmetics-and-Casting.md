@@ -35,7 +35,7 @@ Division from 0 will result in an error. Validate against that.
 
 ## Casting
 
-Casting is a process of converting one value to another, when a conversion is supported.
+Casting is a process of converting one value to another when a conversion is supported.
 
 ### Explicit casting
 
@@ -57,3 +57,11 @@ int a = b;
 ```
 
 The automatic conversion is supported because there is no risk of losing data. In the scenario we had before, we had to do explicit cast because converting from int (4 bytes) to a short (2 bytes) might drop 2 bytes. In our case it didn't matter, but in many cases it might, therefore, just to be safe, we need to do it explicitly (manually).
+
+## Do you understand the topic?
+
+- What arithmetic operations can be performed with number types?
+- What happens when you divide smaller integer from a bigger integer?
+- What happens when you divide from zero?
+- When do you need to cast explicitly?
+- Do you need to cast implicitly?
