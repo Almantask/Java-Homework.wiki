@@ -41,6 +41,20 @@ and we declare a variable `string a2 = "a";`. Doing this `a1 == a2` will return 
 
 A type String is not only useful because it can store text, but it provides a whole bunch of methods to help us work with text.
 
+## Concatenating strings
+
+If you want to stitch two pieces of text together, you can do it using a plus sign (+). `"A" + `"K"` will result in "AK". The only caveat- when you need to concatenate multiple strings. In that case- use `StringBuilder`. Imagine you had 100 `words`. You could:
+
+```java
+String words[] = {...};
+StringBuilder sb = new StringBuilder();
+for(String word in words){
+  sb.append(word);
+}
+```
+
+The above appends all words into one big string and it's fast.
+
 ### Cutting
 
 Sometimes, we might want to ignore a part of a string and cut it. This is done using a `substring(start, end)` method, which takes two parameters: start index and end index. A good use case for this could be getting initials of a person:
@@ -94,3 +108,23 @@ This results in `trimmed` to be equal to `a`.
 ### Is string empty
 
 Lastly, when we are trying to check if a string is empty, we should not `text == ""`. This makes code not so readable. Instead, we should use what string has out of the box- `text.isEmpty()`.
+
+## Key points
+
+- String is for text
+- String cannot be modified
+- All string methods which modify a string, actually return a modified company
+- When working with many strings- use `StringBuilder`
+
+## Do you understand the topic?
+
+- What is the default value of a string?
+- How to get the length of a string?
+- How to store your name?
+- How to check if strings are equal?
+- What should you do if you had to make a new string from 1000 words?
+
+- Write a function which reads your name and surname and returns them
+- Write a function which makes your initials for name and surname separated with space (" ")
+- Write a function which checks if name and surname (as one string) matches yours
+- Combine it all other functions: read your full name, verify it's you and if it is you, print "Hello" + your initials.
