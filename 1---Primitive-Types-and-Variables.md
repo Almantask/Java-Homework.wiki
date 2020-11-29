@@ -4,7 +4,7 @@ Primitive types are usually the same across most programming languages.
 
 ## Type chart
 
-| Type   | Size in bytes (x8 bits) | Purpose                                                   | Default value|
+| Type   | Size in bytes (x8 bits) | Purpose                                                   | Default value    |
 |--------|-------------------------|-----------------------------------------------------------|------------------|
 | byte   | 1                       | raw data                                                  | 0                |
 | short* | 2                       | niche, when memory matters but even then it's no big deal | 0                |
