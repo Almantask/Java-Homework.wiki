@@ -35,3 +35,5 @@ is a variable a, which is an integer and has a value of 1.
   - weight and height?
   - first letter of your name?
   - the answer to the question: "Did you understand primitive types?"
+- What is a variable?
+- Every variable has what 3 parts?
