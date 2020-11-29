@@ -8,7 +8,9 @@ Why do we need double quotes? Imagine if you have a variable called `Kaisinel`. 
 
 ## Null
 
-We already know 
+We already know that every variable within a class scope has a default value. String is no exception- its default value is null. **Null** means that the **value is unknown**. The problem with null is that we cannot interact with them. For example, checking the length of a Stirng, 
+
+## Escaping text and special characters
 
 ## String equality
 
