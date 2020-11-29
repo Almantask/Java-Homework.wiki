@@ -79,7 +79,7 @@ This results in `greetingsEn` to be equal to `Hello, Giunter. Hello, Paul.`.
 
 ### Searching
 
-
+Searching for a word within a string is a common scenario. It's done using the `indexOf(searchableString)` method. For example, if you wanted to find word "happy" within a `String text = "what a happy happy day"` you could `text.indexOf("happy")`, which returns `7`- the first appearance of the word "happy". 
 
 ### Remove white spaces
 
@@ -91,5 +91,6 @@ String trimmed = text.trim();
 
 This results in `trimmed` to be equal to `a`.
 
-### Is string empty or whitespace
+### Is string empty
 
+Lastly, when we are trying to check if a string is empty, we should not `text == ""`. This makes code not so readable. Instead, we should use what string has out of the box- `text.isEmpty()`.
