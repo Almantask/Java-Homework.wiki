@@ -2,7 +2,7 @@
 
 ## Intro
 
-Loop is usually the centre piece of most logic involving processing many of something. And though each requirement is unique, there are many similarities comparing one loop to another. If we break them down, we will realize that we are usually: filtering, mapping or simply iterating through and bubbling the result up. SRP says to not repeat ourselves and Stream is the API that allows adhering to that principle.
+Loop is usually the centrepiece of most logic involving processing many of something. And though each requirement is unique, there are many similarities comparing one loop to another. If we break them down, we will realize that we are usually: filtering, mapping or simply iterating through and bubbling the result up. SRP says to not repeat ourselves and Stream is the API that allows adhering to that principle.
 
 ## Examples
 
@@ -90,6 +90,7 @@ people
 ```
 
 Please note that in the end we call `orElse`, which either returns the oldest person or if the collection was empty- the default person.
+If you would like to understand the magic behind this, please refer to [Optionals](#Optionals) section.
 
 (Returns Mary)
 
@@ -183,17 +184,68 @@ This interface serves one purpose- returns true if the passed any object satisfi
 
 (For simplicity sake, other methods in this interface have been excluded. But it doesn't change the point- those methods are static and does not affect the abstraction)
 
-#### Common Functional Interaces
-
-TODO 
-
 ### Fluent API
 
+What makes a Stream chainable? It's the fact that every method inside a Stream API returns itself. Consider this example:
 
+```java
+public class Builder
+{
+  public Builder addPart(){
+    // add part to _item. Item object doesn't matter.
+    return this;
+  }
+
+  // ends the chain.
+  public Item build() => _item;
+}
+```
+
+So we could use the builder class like this:
+
+```java
+Item item = new Builder()
+                         .addPart()
+                         .addPart()
+                         .build();
+```
+
+This is a so-called **Fluent API** which essentially is method-chaining when a method returns the object that contains it.
 
 ### Super and Extends
 
+This is a pretty complex topic, don't be too afraid not to understand it now, but please do come back to it after you have familiarized yourself more with Stream and generics.
+
+If you inspect how generic Stream methods look like, you might notice that most methods are written as follows:
+
+```java
+DoubleStream mapToDouble(ToDoubleFunction<? super T> mapper)
+```
+
+or 
+
+```java
+IntStream flatMapToInt(Function<? super T,? extends IntStream> mapper)
+```
+
+or 
+
+```java
+void forEachOrdered(Consumer<? super T> action)
+```
+
+The key commonalities here are the three new symbols:
+`?` - something
+`super` - contravariance- in- input- input can be- but not output.
+`extends` - covariance- out- output- output can be generalized- but not input.
+
+To easier memorize this- there is a keyword PECS: Producer- Extends, Consumer- Super.
+
+If you would like to learn more about it, please refer to this [stack overflow post](https://stackoverflow.com/questions/2723397/what-is-pecs-producer-extends-consumer-super).
+
 ### Optional
+
+
 
 ## References
 
