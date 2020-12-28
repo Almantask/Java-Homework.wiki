@@ -9,9 +9,9 @@ Loop is usually the centre piece of most logic involving processing many of some
 Assume that all examples will use either of the three Streams
 
 ```java
-Person timmy = new Person("Timmy", 5); 
-Person tom = new Person("Tom", 18);
-Person mary = new Person("Mary", 26);
+Person timmy = new Person("Timmy", 5, "European"); 
+Person tom = new Person("Tom", 17, "European");
+Person mary = new Person("Mary", 26, "Asian");
 Stream<Person> people = Stream.of(timmy , tom, mary);                          
 ```
 
@@ -77,27 +77,81 @@ listOfListOfNames.flatMap(List::stream);
 
 ### Min/Max
 
+Finding the min/max involves comparing the result to every element of a collection and taking the bigger/smaller one. Therefore, we will need to pass a lambda with two arguments: the bubbling value and the next element.
 
+Get the oldest person:
 
-###  Grouping
+```java
+people
+      .reduce((p1, p2) -> p1.getAge() > p2.getAge() ? p1 : p2)
+      .orElse(new Person("", 0));
+```
+
+Please note that in the end we call `orElse`, which either returns the oldest person or if the collection was empty- the default person.
+
+(Returns Mary)
+
+### Grouping
+
+Grouping is the act of taking a collection and splitting it into groups by some field. It's no different than converting a stream to some collection (after all, Map is a collection).
+
+To group people by their nationality:
+
+```java
+people.collect(Collectors.groupingBy(p -> p.getNationality()));
+```
+
+(Map with two groups: European -> Timmy, Tom; Asian -> Marry)
 
 ### Partitioning
 
+Partitioning is grouping a collection into two parts.
+
+Get groups of underaged and adult people:
+
+```java
+people.collect(Collectors.partitioningBy(p -> p.getAge() > 18))
+```
+
+(Map with two groups: True -> Mary, False -> Tom, Timmy)
+
 ### Iterating
+
+If we want to do something with every element of a collection without changing them, we would put them in a for-each loop. Stream has one too.
+
+Print every person of a collection:
+
+```java
+people.forEach(System.out::println);
+```
+
+(Prints every person to console)
 
 ### Reducing
 
+For summing or averaging or doing a similar operation- we accumulate the results. We start with an initial value and every element does something with that value. In a Stream, this is called reducing.
+
+Sums of all numbers:
+
+```java
+numbers.reduce(0, Integer::sum)
+```
+
+This reads: we start from 0, then we take the result (sum in our case) and use `sum` function with every element and result. If we refer to the numbers collection from before, it would go through them like this: `0 + 1`, 1 + 3`, `4 + 2`.
+
+(Returns 6)
+
 ## Explanations
 
-### Collectors
-
-### Super and Extends
+### Function as Argument
 
 ### Functional Interface and Lambda
 
-### Optional
-
 ### Fluent API
+
+### Super and Extends
+
+### Optional
 
 ## References
 
