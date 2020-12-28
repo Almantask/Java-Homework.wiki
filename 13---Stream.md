@@ -90,7 +90,7 @@ people
 ```
 
 Please note that in the end we call `orElse`, which either returns the oldest person or if the collection was empty- the default person.
-If you would like to understand the magic behind this, please refer to [Optionals](#Optionals) section.
+If you would like to understand the magic behind this, please refer to [Optional](#Optional) section.
 
 (Returns Mary)
 
