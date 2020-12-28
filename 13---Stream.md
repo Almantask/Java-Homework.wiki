@@ -43,7 +43,7 @@ Get people names:
 .map(Person::getName)
 ```
 
-Refer to [Lambda](#lambda) section.
+In case you are confused about the syntax, refer to [Lambda](#lambda) section.
 
 (Stream with "Timmy", "Tom", "Mary")
 
