@@ -64,9 +64,7 @@ Flattening is the act of taking a collection of collections and making a single 
 If we have 2 lists of names:
 
 ```
-List<List<String>> listOfListOfNames = new List();
-listOfListOfNames.Add(names);
-listOfListOfNames.Add(names);
+List<List<String>> listOfListOfNames = list.of(names, names);
 ```
 
 To join all names under one list can be done:
