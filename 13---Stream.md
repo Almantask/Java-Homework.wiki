@@ -192,12 +192,14 @@ What makes a Stream chainable? It's the fact that every method inside a Stream A
 public class Builder
 {
   public Builder addPart(){
-    // add part to _item. Item object doesn't matter.
+    // add part to item. Item object doesn't matter.
     return this;
   }
 
   // ends the chain.
-  public Item build() => _item;
+  public Item build(){
+    return item;
+  }
 }
 ```
 
