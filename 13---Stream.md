@@ -6,7 +6,7 @@ Loop is usually the centre piece of most logic involving processing many of some
 
 ## Examples
 
-Assume that all examples will use either of the three Streams
+Assume that all examples will use either of the three Streams:
 
 ```java
 Person timmy = new Person("Timmy", 5, "European"); 
@@ -40,8 +40,10 @@ Mapping is an act of making a new value out of each element in a collection.
 Get people names:
 
 ```java
-.map(p -> p.getName())
+.map(Person::getName)
 ```
+
+Refer to [Lambda](Lambda) section.
 
 (Stream with "Timmy", "Tom", "Mary")
 
@@ -143,11 +145,51 @@ This reads: we start from 0, then we take the result (sum in our case) and use `
 
 ## Explanations
 
-### Function as Argument
+### Lambda
+
+Lambda is a function as an argument. It can also mean that there is no function and we're making one on the fly.
+
+You might have noticed the weird `::` symbols. It simply means that we're passing an existing function as an argument. On the left side- we will have a class, on the right side- we will have a function. As long as the function input and output matches, we can use it instead of a lambda.
+
+Lambda, on the other hand, can be made either by providing an argument on the left side of an arrow `->` and what we do to the right side of an arrow. Try to limit your lambdas with a single line of code, but if you wanted, you can make them multi-statement, wrapping them between `{}`.
+
+For example:
+
+```java
+p -> System.out.println(p)
+```
+
+is the same as:
+
+```java
+System.out::println
+```
+
+The difference is that in the first case we made a function (lambda) ourselves and in the second case we simply passed an existing function.
 
 ### Functional Interface and Lambda
 
+Some interfaces are dead simple- with a single method. Implementation for such interfaces is also usually just that one method. Therefore, we don't always have to implement an interface as such- we can pass a lambda. But only if that interface is decorated with a `FunctionalInterface` annotation.
+
+Why can we pass a lambda to a `filter` method on `Stream`? Because it takes a functional interface. Here is how it looks like under the sheets:
+
+```java
+@FunctionalInterface
+public interface Predicate<T> {
+    boolean test(T t);
+```
+
+This interface serves one purpose- returns true if the passed any object satisfies the conditions. Else return false. What conditions? It can be anything, really, for example, `t -> true` would mean that it is always valid.
+
+(For simplicity sake, other methods in this interface have been excluded. But it doesn't change the point- those methods are static and does not affect the abstraction)
+
+#### Common Functional Interaces
+
+TODO 
+
 ### Fluent API
+
+
 
 ### Super and Extends
 
