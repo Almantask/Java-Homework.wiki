@@ -245,7 +245,15 @@ If you would like to learn more about it, please refer to this [stack overflow p
 
 ### Optional
 
+Sometimes, we want to return the result but don't really know how to handle the scenario when there isn't any result. Sometimes, there is either some value or no value. In functional programming, it's called a `Maybe` data structure.
 
+With Stream API we have already experienced it. That's exactly what happens when you call
+
+```java
+orElse(lambda)
+```
+
+Which either returns the value found or a default one, if there isn't any value found.
 
 ## References
 
