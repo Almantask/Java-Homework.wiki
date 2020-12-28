@@ -139,7 +139,7 @@ Sums of all numbers:
 numbers.reduce(0, Integer::sum)
 ```
 
-This reads: we start from 0, then we take the result (sum in our case) and use `sum` function with every element and result. If we refer to the numbers collection from before, it would go through them like this: `0 + 1`, 1 + 3`, `4 + 2`.
+This reads: we start from 0, then we take the result (sum in our case) and use `sum` function with every element and result. If we refer to the numbers collection from before, it would go through them like this: `0 + 1`, `1 + 3`, `4 + 2`.
 
 (Returns 6)
 
