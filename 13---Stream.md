@@ -234,10 +234,10 @@ or
 void forEachOrdered(Consumer<? super T> action)
 ```
 
-The key commonalities here are the three new symbols:
-`?` - something
-`super` - contravariance- in- input- input can be- but not output.
-`extends` - covariance- out- output- output can be generalized- but not input.
+The key commonalities here are the three new symbols:  
+`?` - something  
+`super` - contravariance- in- input- input can be- but not output.  
+`extends` - covariance- out- output- output can be generalized- but not input.  
 
 To easier memorize this- there is a keyword PECS: Producer- Extends, Consumer- Super.
 
