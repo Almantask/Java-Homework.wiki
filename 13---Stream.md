@@ -40,7 +40,7 @@ Mapping is an act of making a new value out of each element in a collection.
 Get people names:
 
 ```java
-.map(Person::getName)
+people.map(Person::getName)
 ```
 
 In case you are confused about the syntax, refer to [Lambda](#lambda) section.
