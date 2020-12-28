@@ -16,7 +16,11 @@ Stream<Person> people = Stream.of(timmy , tom, mary);
 ```
 
 ```java
-Stream<Integer> names = Stream.of("Tom", "Timmy", "Mary");
+Stream<String> names = Stream.of("Tom", "Timmy", "Mary");
+```
+
+```java
+Stream<Integer> numbers = Stream.of(1, 3, 2);
 ```
 
 ### Filtering
