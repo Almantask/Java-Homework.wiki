@@ -12,21 +12,10 @@
 <br>
 <a href="https://github.com/Almantask/Java-Homework/wiki/Time">Time</a>
 <br>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Array"></a>
-<br>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Array"></a>
-<br>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Array"></a>
-<br>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Array"></a>
-<br>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Array"></a>
-<br>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Array"></a>
-</details>
+<a href="https://github.com/Almantask/Java-Homework/wiki/Class-and-Object">Class and Object</a>
 <details>
   <summary>Git</summary>
-  TODO
+  TODO: git, gitflow
 </details>
 <details>
   <summary>Java- Advanced</summary>
