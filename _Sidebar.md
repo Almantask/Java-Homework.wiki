@@ -5,12 +5,6 @@
 <a href="https://github.com/Almantask/Java-Homework/wiki/Arithmetics-and-Casting">Arithmetics and Casting</a>
 <a href="https://github.com/Almantask/Java-Homework/wiki/Function-and-Comments">Function and Comments</a>
 <a href="https://github.com/Almantask/Java-Homework/wiki/Array"></a>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Arithmetics-and-Casting">Arithmetics and Casting</a>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Arithmetics-and-Casting">Arithmetics and Casting</a>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Arithmetics-and-Casting">Arithmetics and Casting</a>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Arithmetics-and-Casting">Arithmetics and Casting</a>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Arithmetics-and-Casting">Arithmetics and Casting</a>
-<a href="https://github.com/Almantask/Java-Homework/wiki/Arithmetics-and-Casting">Arithmetics and Casting</a>
 </pre>
 </details>
 <details>
