@@ -1,6 +1,6 @@
 <details>
   <summary>Java- Fundamentals</summary>
-  [Primitive Types, Variables and Scope](https://github.com/Almantask/Java-Homework/wiki/Primitive-Types,-Variables-and-Scope)
+  (Primitive Types, Variables and Scope)[https://github.com/Almantask/Java-Homework/wiki/Primitive-Types,-Variables-and-Scope]
 </details>
 <details>
   <summary>Java- Advanced</summary>
