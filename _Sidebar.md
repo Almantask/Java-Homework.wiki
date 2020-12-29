@@ -19,10 +19,10 @@
   TODO
 </details>
 <details>
-  <summary>Spring</summary>
+  <summary>Angular</summary>
   TODO
 </details>
 <details>
-  <summary>Angular</summary>
+  <summary>Spring</summary>
   TODO
 </details>
